@@ -2,7 +2,7 @@
 
 Es un prototipo en **Unity 6** donde un zorro intenta escapar de una aldea mientras un **cazador controlado por IA** lo persigue. El cazador usa el **sistema de navegación de Unity (NavMesh + NavMeshAgent)**, que calcula las rutas con **A\***, y una **máquina de estados** que decide a dónde ir según lo que ve y oye.
 
-🎥 **Video del prototipo:** _(pega aquí tu enlace de YouTube o Loom)_
+🎥 **Video del prototipo:** https://youtu.be/xXLt-fT2nO8 
 
 ---
 
